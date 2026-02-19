@@ -1,4 +1,4 @@
-# MCI10798 - Rpi Pico IO
+# Rpi Pico IO
 
 ![Perspectiva](assets/foto3_pico_io.png)
 
@@ -31,9 +31,9 @@ Además, incluye otros headers conectados directamente a pins de la Raspberry Pi
 - Computador.
 - Raspberry Pi Pico u otro microcontrolador compatible.
 - Cable USB compatible con nuestro microcontrolador.
-- USB to RS485 con sus cable USB.
-- 3 Cables macho-macho.
-- 14 Cables hembra-hembra.
+- USB to RS485 con sus cable USB
+- 3 Cables macho-macho
+- 14 Cables hembra-hembra
 
 ### Requerimientos de software
 - [Thonny](https://thonny.org/)
